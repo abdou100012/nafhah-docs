@@ -57,6 +57,18 @@
 - لون المتجر يبقى لون الأزرار والروابط، وخط المتجر يبقى لخط النصوص. العناوين بخط الرقعة.
 - الواجهة وبصمة العطر وعطر الساعة وذيل الصفحة بلون العود الداكن: هذه هوية الثيم.
 
+## ٨. اكتشف عطرك
+قسم في الصفحة الرئيسية يسأل الزائر أربعة أسئلة، سؤالا بعد سؤال: أي رائحة يحب (عود، مسك، عنبر، ورد، خشبي، منعش، حلو، بخور)، متى سيضعه، في أي موسم، وهل يحبه هادئا أم ثابتا وفوّاحا. ثم يقترح أنسب ثلاثة عطور مع سبب اختيار كل منها.
+- لا يحتاج إعدادا جديدا: يقرأ وسوم النوتات والثبات والموسم والوقت نفسها. كلما كانت وسوم العطر أكمل، كانت الاقتراحات أدق.
+- يمكنك اختيار تصنيف يختار منه، وإلا يختار من أحدث 48 منتجا.
+
+## ٩. يتناغم معه
+في صفحة المنتج، بعد زر الشراء: عطور يمكن وضعها مع هذا العطر (طبقة فوق طبقة). يختارها الثيم وحده: عطور تشترك معه في نوتة القاعدة (مثل العود أو المسك) وتضيف عائلة ليست فيه. يظهر مع كل عطر «يجمعهما» و«يضيف» وزر الإضافة للسلة.
+- لإخفائه: إعدادات الثيم ← «عرض «يتناغم معه» في صفحة المنتج».
+
+## ١٠. جرّبه قبل الزجاجة الكاملة
+إذا أضفت للعطر خيار حجم فيه عينة صغيرة (10 مل أو أقل) بجانب حجم أكبر، مثل `5 مل` و`50 مل` و`100 مل`، يظهر فوق زر الشراء سطر «جرّبه قبل الزجاجة الكاملة»، وزره يختار حجم العينة مباشرة.
+
 ---
 
 ## Nafhah guide (English)
@@ -76,5 +88,11 @@ Salla's tag field rejects `:`, `,` and Arabic tanween, so write `عالي جدا
 **Shop by scent:** one coloured tile per scent family, each linked to a category, tag or page.
 
 **Ready home page:** opening scene, shop by scent, featured products, scent for this hour, house story, square banners, reviews. Replace the sample photos and texts in the theme editor.
+
+**Find your perfume:** a home block with four quick questions (scent family, time, season, soft or strong), then the three best perfumes with the reasons. It reads the same note and wear tags; optionally limit it to a category.
+
+**Layers well with:** on the product page, perfumes that share a base note with this one and add a family it lacks, with "shared base / adds" and an add button. Turn it off in theme settings.
+
+**Try before the full bottle:** add a size option with a sample (10 ml or less) beside a bigger bottle, e.g. `5 ml / 50 ml / 100 ml`, and a line above the buy button offers the sample and selects it.
 
 **Support:** abdou100012@gmail.com · WhatsApp [wa.me/212610207176](https://wa.me/212610207176)
